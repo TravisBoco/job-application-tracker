@@ -1,0 +1,14 @@
+# Backend (Java / Maven)
+backend/target/
+
+# Frontend (Node / React)
+frontend/node_modules/
+frontend/dist/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
